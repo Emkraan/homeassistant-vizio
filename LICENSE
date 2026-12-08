@@ -1,11 +1,7 @@
 MIT License
 
-Copyright (c) 2026 Emkraan
-
-The vendored client in custom_components/vizio/vizaio/ is vizaio 0.7.1 and carries its
-original notice:
-
-Copyright (c) 2026 Raman Gupta (vizaio)
+Copyright (c) 2026 Raman Gupta (original vizaio client, vendored)
+Copyright (c) 2026 Emkraan (integration)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

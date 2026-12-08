@@ -118,4 +118,4 @@ Home Assistant polls the TV every 30 seconds through the SmartCast local API. A 
 
 ## License
 
-MIT. The vendored client in `custom_components/vizio/vizaio/` is [vizaio](https://github.com/raman325/vizaio) 0.7.1 by Raman Gupta, also MIT. See [LICENSE](LICENSE).
+MIT. The vendored client in `custom_components/vizio/vizaio/` is [vizaio](https://github.com/raman325/vizaio) 0.7.1 by Raman Gupta, also MIT. See [LICENSE](LICENSE) and the vendored client's own notice in `custom_components/vizio/vizaio/LICENSE`.
