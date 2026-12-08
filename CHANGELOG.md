@@ -11,3 +11,5 @@ First release.
 - Media player (power, volume, mute, inputs, bundled app launch, sound mode, channel up and down, play and pause), remote (power and any SmartCast key), config flow with PIN pairing, reauth and reconfigure.
 - Vendors the vizaio 0.7.1 client (MIT) so the integration has no runtime dependency to break on a Home Assistant update.
 - Not carried over from core yet: the `update_setting` and `send_text` services, the app include and exclude filter, and zeroconf discovery.
+
+Brand icon: the official VIZIO site icon at its published size (196 px, not upscaled); the site publishes no larger square mark.
