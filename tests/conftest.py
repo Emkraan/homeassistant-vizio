@@ -9,7 +9,7 @@ from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from custom_components.vizio.const import DOMAIN
 
-SERIAL = "30LBSFY2JC05110"
+SERIAL = "TESTSERIAL0001"
 
 
 @pytest.fixture(autouse=True)
@@ -68,7 +68,7 @@ def entry() -> MockConfigEntry:
         title="TV - Living Room",
         unique_id=SERIAL,
         data={
-            "host": "10.20.31.97:7345",
+            "host": "192.0.2.10:7345",
             "name": "TV - Living Room",
             "device_class": "tv",
             "access_token": "token",
