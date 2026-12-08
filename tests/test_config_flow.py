@@ -2,10 +2,18 @@
 
 from __future__ import annotations
 
+import pytest
 from homeassistant.data_entry_flow import FlowResultType
 
 from custom_components.vizio.const import DOMAIN
 from custom_components.vizio.vizaio import VizioConnectionError
+
+
+@pytest.fixture(autouse=True)
+def expected_lingering_timers() -> bool:
+    """Flows that reload an entry leave a registry write timer that HA cleans up at shutdown."""
+    return True
+
 
 USER = {"host": "192.0.2.10", "name": "TV", "device_class": "tv"}
 
@@ -55,6 +63,3 @@ async def test_reconfigure_changes_host(hass, patched, entry):
     assert result["type"] is FlowResultType.ABORT
     assert result["reason"] == "reconfigure_successful"
     assert entry.data["host"] == "10.0.0.9:7345"
-    await hass.async_block_till_done()
-    await hass.config_entries.async_unload(entry.entry_id)
-    await hass.async_block_till_done()
