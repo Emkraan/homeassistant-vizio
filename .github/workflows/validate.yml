@@ -17,6 +17,8 @@ jobs:
       issues: write
     with:
       hacs-category: integration
+      # TEMPORARY: HACS reads the license from main, which this PR fixes. Removed in the next PR.
+      hacs-ignore: license
 
   check:
     name: Check
