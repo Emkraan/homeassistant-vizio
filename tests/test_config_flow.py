@@ -55,3 +55,6 @@ async def test_reconfigure_changes_host(hass, patched, entry):
     assert result["type"] is FlowResultType.ABORT
     assert result["reason"] == "reconfigure_successful"
     assert entry.data["host"] == "10.0.0.9:7345"
+    await hass.async_block_till_done()
+    await hass.config_entries.async_unload(entry.entry_id)
+    await hass.async_block_till_done()
