@@ -1,0 +1,65 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "VIZIO SmartCast",
+        "description": "Turn the TV on, then enter its IP address.",
+        "data": {
+          "host": "Host",
+          "name": "Name",
+          "device_class": "Device type"
+        }
+      },
+      "pair": {
+        "title": "Pair with the TV",
+        "description": "Enter the PIN shown on the TV screen.",
+        "data": {
+          "pin": "PIN"
+        }
+      },
+      "reconfigure": {
+        "title": "Change the TV address",
+        "data": {
+          "host": "Host"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The device did not answer. Turn it on and check the address.",
+      "no_serial": "The device did not report a serial number.",
+      "invalid_pin": "The PIN was not accepted."
+    },
+    "abort": {
+      "already_configured": "This device is already set up.",
+      "cannot_connect": "The device did not answer. Turn it on and try again.",
+      "reauth_successful": "Pairing refreshed.",
+      "reconfigure_successful": "Address updated."
+    }
+  },
+  "selector": {
+    "device_class": {
+      "options": {
+        "tv": "TV",
+        "speaker": "Soundbar or speaker"
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "reachable": {
+        "name": "Reachable"
+      }
+    }
+  },
+  "exceptions": {
+    "command_failed": {
+      "message": "The device did not accept the command. It may be off."
+    },
+    "invalid_sound_mode": {
+      "message": "Sound mode {sound_mode} is not available."
+    },
+    "invalid_source": {
+      "message": "Source {source} is not available."
+    }
+  }
+}
