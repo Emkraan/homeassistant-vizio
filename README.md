@@ -8,7 +8,7 @@ A TV that is off reads off, not unavailable.
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
 [![Release](https://img.shields.io/github/v/release/Emkraan/homeassistant-vizio?include_prereleases)](https://github.com/Emkraan/homeassistant-vizio/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
 ⚠️ 🚨 **This is an unofficial integration and is not affiliated with or endorsed by VIZIO.** 🚨 ⚠️
 
@@ -118,4 +118,4 @@ Home Assistant polls the TV every 30 seconds through the SmartCast local API. A 
 
 ## License
 
-MIT. The vendored client in `custom_components/vizio/vizaio/` is [vizaio](https://github.com/raman325/vizaio) 0.7.1 by Raman Gupta, also MIT. See [LICENSE](LICENSE) and the vendored client's own notice in `custom_components/vizio/vizaio/LICENSE`.
+Apache License 2.0. The vendored client in `custom_components/vizio/vizaio/` is [vizaio](https://github.com/raman325/vizaio) 0.7.1 by Raman Gupta, under the MIT License. See [LICENSE](LICENSE), [NOTICE](NOTICE) and the vendored client's own notice in `custom_components/vizio/vizaio/LICENSE`.
