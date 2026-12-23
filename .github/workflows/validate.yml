@@ -39,6 +39,8 @@ jobs:
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
+          # Home Assistant runs on 3.14. On 3.15 many of its pinned libraries have no prebuilt package
+          # and are compiled on every run. Raise this and the cap in renovate.json together.
           python-version: "3.14"
 
       - name: Install test dependencies
