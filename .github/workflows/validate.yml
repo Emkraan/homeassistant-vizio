@@ -24,7 +24,7 @@ jobs:
       hacs-category: integration
 
   base:
-    uses: Emkraan/.github/.github/workflows/reusable-pr-check.yml@0f0190e75fde310a3a02844f1d0bdb9760a944c3 # v1.1.1
+    uses: Emkraan/.github/.github/workflows/reusable-pr-check.yml@11a99700bdd42681a3998f850d7df0b95e4f03e7 # v1.1.2
     permissions:
       contents: read
       pull-requests: read
@@ -42,7 +42,12 @@ jobs:
           python-version: "3.14"
 
       - name: Install test dependencies
-        run: pip install --quiet pytest-homeassistant-custom-component
+        # The second install applies Home Assistant's own version list. Without it pip takes the newest
+        # release of a library the test kit patches, and a new major (habluetooth 10) breaks every test.
+        run: |
+          pip install --quiet pytest-homeassistant-custom-component
+          constraints=$(python -c 'import homeassistant, pathlib; print(pathlib.Path(homeassistant.__file__).parent / "package_constraints.txt")')
+          pip install --quiet -c "$constraints" pytest-homeassistant-custom-component
 
       - name: Run tests
         run: python -m pytest tests -q
